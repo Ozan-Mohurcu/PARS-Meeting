@@ -1,0 +1,15 @@
+node_modules/
+data/
+data-demo/
+models/
+vendor/
+.toolchain/
+.tmp/
+bin/
+*.log
+*.wav
+!test/fixtures/*.wav
+native/pars-asr/target/
+artifacts/
+web/media/
+design-references/

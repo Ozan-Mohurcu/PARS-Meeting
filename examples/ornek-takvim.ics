@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PARS Meeting//Kurgusal ornek//TR
+BEGIN:VEVENT
+UID:pars-ornek-1
+SUMMARY:Ürün haftalık (kurgusal)
+DTSTART;TZID=Europe/Istanbul:20270104T100000
+DTEND;TZID=Europe/Istanbul:20270104T103000
+ATTENDEE;CN=Ayşe Demir:invalid:nomail
+ATTENDEE;CN=Mehmet Kaya:invalid:nomail
+ATTENDEE;CN=Zeynep Arslan:invalid:nomail
+ATTENDEE;CN=Can Yıldız:invalid:nomail
+END:VEVENT
+END:VCALENDAR

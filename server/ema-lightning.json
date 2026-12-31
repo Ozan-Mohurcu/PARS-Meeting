@@ -1,0 +1,11 @@
+{
+  "voice": "EMA Lightning 1.3.0",
+  "source": "https://huggingface.co/canberkkkkkk/ema-lightning",
+  "revision": "1ff3873991abec587ec6fc68e95df4e72b9d297a",
+  "dir": "models/ema-lightning",
+  "packages": "vendor/ema-lightning",
+  "files": {
+    "ema.pt": "95aec03dafbe0e1d69bca774ab597c779464729a14bc99bfcb52480090c7dfe6",
+    "decoder.pt": "9595819b173f411340f63d11332695121a97f8bf1f6d8b6fef0b21cf99c7ad67"
+  }
+}

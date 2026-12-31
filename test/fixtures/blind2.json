@@ -1,0 +1,1310 @@
+{
+ "meetings": [
+  {
+   "title": "Otel haftalık operasyon toplantısı",
+   "date": "2026-09-07",
+   "participants": [
+    "Nermin Aksoylu",
+    "Tayfun Girgin",
+    "Sevda Kılınçer",
+    "Okan Dirican"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Nermin Aksoylu",
+     "text": "Günaydın arkadaşlar, herkes geldi mi? Sevda Hanım yoldaymış galiba."
+    },
+    {
+     "i": 1,
+     "speaker": "Sevda Kılınçer",
+     "text": "Yok yok buradayım, asansörü bekledim sadece. Yine üçüncü katta takılı kaldı."
+    },
+    {
+     "i": 2,
+     "speaker": "Nermin Aksoylu",
+     "text": "Hah, ondan başlayalım o zaman. Tayfun Bey, asansör firmasıyla görüşmüştünüz siz, ne dediler?"
+    },
+    {
+     "i": 3,
+     "speaker": "Tayfun Girgin",
+     "text": "Cumartesi geldiler, kapı sensörünü değiştirdiler. Ama demek ki sorun sensörde değilmiş."
+    },
+    {
+     "i": 4,
+     "speaker": "Nermin Aksoylu",
+     "text": "Misafir içinde kalırsa rezil oluruz. Siz bugün tekrar arayın lütfen, bu sefer ustabaşını göndersinler."
+    },
+    {
+     "i": 5,
+     "speaker": "Tayfun Girgin",
+     "text": "Tamamdır Nermin Hanım."
+    },
+    {
+     "i": 6,
+     "speaker": "Sevda Kılınçer",
+     "text": "Bu arada çarşaf konusu... Doluluk yüzde doksanı geçti, yedek takım yetişmiyor. Kızlar kurutmadan alıp odaya koşuyor."
+    },
+    {
+     "i": 7,
+     "speaker": "Okan Dirican",
+     "text": "Bizde de masa örtüleri öyle, valla geçen akşam peçeteyle idare ettik."
+    },
+    {
+     "i": 8,
+     "speaker": "Nermin Aksoylu",
+     "text": "Peki dışarıdaki çamaşırhaneye mi versek bir kısmını?"
+    },
+    {
+     "i": 9,
+     "speaker": "Sevda Kılınçer",
+     "text": "Daha önce denedik onu, iki çuval havlu kayıp geldi. Ben pek sıcak bakmıyorum açıkçası."
+    },
+    {
+     "i": 10,
+     "speaker": "Tayfun Girgin",
+     "text": "Fiyatı da uçuk zaten."
+    },
+    {
+     "i": 11,
+     "speaker": "Nermin Aksoylu",
+     "text": "Anladım, o zaman dışarı vermiyoruz, kendi çamaşırhanemize akşam vardiyası ekliyoruz."
+    },
+    {
+     "i": 12,
+     "speaker": "Sevda Kılınçer",
+     "text": "Çok iyi olur. Ben vardiya listesini çarşambaya kadar çıkarırım size."
+    },
+    {
+     "i": 13,
+     "speaker": "Nermin Aksoylu",
+     "text": "Güzel. Okan Bey, kahvaltı şikâyetleri ne durumda? Yorumlarda hâlâ kuyruktan bahsediyorlar."
+    },
+    {
+     "i": 14,
+     "speaker": "Okan Dirican",
+     "text": "Omlet istasyonunu ikiye böldük geçen hafta, kuyruk epey azaldı aslında. Yorumlar eski bence."
+    },
+    {
+     "i": 15,
+     "speaker": "Tayfun Girgin",
+     "text": "Kahvaltıyı yarım saat erken açsak nasıl olur? Tur grupları altı buçukta lobide dikiliyor."
+    },
+    {
+     "i": 16,
+     "speaker": "Okan Dirican",
+     "text": "Altı buçukta açarsam mutfak beşte girmek zorunda, o ekibi bulamam ben şu an."
+    },
+    {
+     "i": 17,
+     "speaker": "Nermin Aksoylu",
+     "text": "Şimdilik kalsın, sezon sonunda tekrar bakarız ona."
+    },
+    {
+     "i": 18,
+     "speaker": "Okan Dirican",
+     "text": "Bir de düğün var ayın on dokuzunda, iki yüz elli kişi. Menüyü gelin tarafı hâlâ onaylamadı."
+    },
+    {
+     "i": 19,
+     "speaker": "Nermin Aksoylu",
+     "text": "Okan Bey, siz perşembe gününe kadar gelin tarafından yazılı onay alın, bu böyle ucu açık kalmasın."
+    },
+    {
+     "i": 20,
+     "speaker": "Sevda Kılınçer",
+     "text": "Ha, balo salonunun halıları da leş gibi, birinin halı yıkamacıyı araması lazım."
+    },
+    {
+     "i": 21,
+     "speaker": "Nermin Aksoylu",
+     "text": "Doğru. Düğün günü otoparkı da dışarıdan gelene kapatıyoruz, geçen seferki rezaleti yaşamayalım."
+    },
+    {
+     "i": 22,
+     "speaker": "Nermin Aksoylu",
+     "text": "Peki, eklemek isteyen yoksa dağılalım, kolay gelsin herkese."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 11
+     },
+     {
+      "i": 21
+     }
+    ],
+    "tasks": [
+     {
+      "i": 4,
+      "assignee": "Tayfun Girgin",
+      "due": "2026-09-07"
+     },
+     {
+      "i": 12,
+      "assignee": "Sevda Kılınçer",
+      "due": "2026-09-09"
+     },
+     {
+      "i": 19,
+      "assignee": "Okan Dirican",
+      "due": "2026-09-10"
+     },
+     {
+      "i": 20,
+      "assignee": null,
+      "due": null
+     }
+    ]
+   }
+  },
+  {
+   "title": "Kooperatif yönetim kurulu, zeytin sezonu",
+   "date": "2026-10-22",
+   "participants": [
+    "Hasan Yörükoğlu",
+    "Fadime Çetinel",
+    "Veli Karabağ",
+    "Gülizar Ünsever",
+    "Mustafa Tokgöz"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "Hoş geldiniz, çaylar geliyor. Veli abi senin traktör oldu mu?"
+    },
+    {
+     "i": 1,
+     "speaker": "Veli Karabağ",
+     "text": "Oldu oldu, şanzımanmış. Cebimizi yaktı ama yürüyor."
+    },
+    {
+     "i": 2,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "Geçmiş olsun. Şimdi zeytin başlıyor malum, sıkım işini konuşmamız lazım önce."
+    },
+    {
+     "i": 3,
+     "speaker": "Fadime Çetinel",
+     "text": "Geçen sene Yenice'deki fabrikaya verdik, asit yüksek çıktı. Millet hâlâ bana söyleniyor."
+    },
+    {
+     "i": 4,
+     "speaker": "Mustafa Tokgöz",
+     "text": "Fabrikadan değil o ya, zeytin çuvalda üç gün bekledi, ondan."
+    },
+    {
+     "i": 5,
+     "speaker": "Gülizar Ünsever",
+     "text": "Bence de. Çuval yerine kasa kullansak yarı yarıya düzelir."
+    },
+    {
+     "i": 6,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "Kasa alacak para var mı peki Gülizar?"
+    },
+    {
+     "i": 7,
+     "speaker": "Gülizar Ünsever",
+     "text": "Eylül satışından kalan para duruyor, ödemeleri de yaptık. Dört yüz kasaya yeter rahat."
+    },
+    {
+     "i": 8,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "E tamam, alıyoruz o zaman kasaları, çuval işi bu sene bitti."
+    },
+    {
+     "i": 9,
+     "speaker": "Gülizar Ünsever",
+     "text": "Ben iki üç yerden fiyat alayım pazartesiye kadar, ona göre konuşuruz satıcıyla."
+    },
+    {
+     "i": 10,
+     "speaker": "Veli Karabağ",
+     "text": "Benim kayınço plastik işinde İzmir'de, numarası var yani."
+    },
+    {
+     "i": 11,
+     "speaker": "Fadime Çetinel",
+     "text": "Fabrika ne olacak, yine Yenice mi?"
+    },
+    {
+     "i": 12,
+     "speaker": "Mustafa Tokgöz",
+     "text": "Öbür fabrika kilosuna iki lira fazla istiyor. O parayı ortak vermez."
+    },
+    {
+     "i": 13,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "Yenice'de kalalım diyen? Herkes aynı fikirde, iyi, Yenice'yle devam. Mustafa, sen yarın bir uğra fabrikaya, bize hangi günleri ayıracaklar öğren."
+    },
+    {
+     "i": 14,
+     "speaker": "Mustafa Tokgöz",
+     "text": "Olur, zaten o taraftayım."
+    },
+    {
+     "i": 15,
+     "speaker": "Veli Karabağ",
+     "text": "Kantarın ayarı da bozuk ha, ona bir baktırmak lazım."
+    },
+    {
+     "i": 16,
+     "speaker": "Veli Karabağ",
+     "text": "Bir de damla sulama desteği vardı, ne oldu o? Ben evrakı verdim ağustosta."
+    },
+    {
+     "i": 17,
+     "speaker": "Fadime Çetinel",
+     "text": "İl müdürlüğünde bekliyor. Dosyalar tek tek inceleniyormuş, otuz sekiz dosya girdi bizden."
+    },
+    {
+     "i": 18,
+     "speaker": "Veli Karabağ",
+     "text": "Çıkarsa ben alt tarlayı da çevireceğim damlamaya. Çıkmazsa bir sene daha salma sulama artık."
+    },
+    {
+     "i": 19,
+     "speaker": "Gülizar Ünsever",
+     "text": "Fuar için de yazı gelmişti, Antalya. Stant parası bayağı yüksek bu sene."
+    },
+    {
+     "i": 20,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "Valla o parayla iki ay mazot alırız. Gitmiyoruz fuara, seneye kısmet."
+    },
+    {
+     "i": 21,
+     "speaker": "Fadime Çetinel",
+     "text": "İyi oldu. Ben de çekiniyordum söylemeye."
+    },
+    {
+     "i": 22,
+     "speaker": "Hasan Yörükoğlu",
+     "text": "Bu konuştuklarımızı da Fadime yazsın ortakların grubuna bu akşam, herkesin haberi olsun."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 8
+     },
+     {
+      "i": 13
+     },
+     {
+      "i": 20
+     }
+    ],
+    "tasks": [
+     {
+      "i": 9,
+      "assignee": "Gülizar Ünsever",
+      "due": "2026-10-26"
+     },
+     {
+      "i": 13,
+      "assignee": "Mustafa Tokgöz",
+      "due": "2026-10-23"
+     },
+     {
+      "i": 15,
+      "assignee": null,
+      "due": null
+     },
+     {
+      "i": 22,
+      "assignee": "Fadime Çetinel",
+      "due": "2026-10-22"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Mimarlık ofisi proje toplantısı",
+   "date": "2026-11-03",
+   "participants": [
+    "Defne Alkor",
+    "Barış Sunguroğlu",
+    "İlke Tamer",
+    "Cem Özyalçın"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Defne Alkor",
+     "text": "Selam, gecikeceğim sandım ama trafik açıktı neyse ki. Cem bağlandı mı?"
+    },
+    {
+     "i": 1,
+     "speaker": "Cem Özyalçın",
+     "text": "Buradayım, sesim geliyor mu? Şantiyedeyim, arkada beton pompası var kusura bakmayın."
+    },
+    {
+     "i": 2,
+     "speaker": "Defne Alkor",
+     "text": "Geliyor geliyor. Urla'daki villadan başlayalım. Müşteri dün akşam mesaj attı, cepheyi fazla soğuk bulmuş."
+    },
+    {
+     "i": 3,
+     "speaker": "Barış Sunguroğlu",
+     "text": "Yine mi ya? Üçüncü cephe bu."
+    },
+    {
+     "i": 4,
+     "speaker": "İlke Tamer",
+     "text": "Haksız değil ama, brüt beton o kadar yüzeyde hastane gibi duruyor render'da."
+    },
+    {
+     "i": 5,
+     "speaker": "Barış Sunguroğlu",
+     "text": "Ahşap kaplama koyarız, altı ay sonra güneşte grileşti diye ararlar. Gördük bunu Çeşme'de."
+    },
+    {
+     "i": 6,
+     "speaker": "Cem Özyalçın",
+     "text": "Taş olsa? Burada yerel bir ocak var, adam metrekaresine makul fiyat veriyor."
+    },
+    {
+     "i": 7,
+     "speaker": "Defne Alkor",
+     "text": "Taş hoşuma gitti benim. İtiraz yoksa zemin katı taş yapıyoruz, üst kat sıva kalıyor."
+    },
+    {
+     "i": 8,
+     "speaker": "İlke Tamer",
+     "text": "İtirazım yok. Render'ı ben revize ederim, perşembeye yetişir."
+    },
+    {
+     "i": 9,
+     "speaker": "Defne Alkor",
+     "text": "Süper. Cem, ocaktan bir numune al gelirken, elimizle bakalım."
+    },
+    {
+     "i": 10,
+     "speaker": "Cem Özyalçın",
+     "text": "Olur. Bu arada temel demirleri bağlandı, yapı denetim dün gördü, sorun çıkmadı."
+    },
+    {
+     "i": 11,
+     "speaker": "Barış Sunguroğlu",
+     "text": "Oh iyi. Ben ruhsat paftalarıyla boğuşuyorum hâlâ, yangın merdiveni ölçüsü tutmuyor bir türlü."
+    },
+    {
+     "i": 12,
+     "speaker": "Defne Alkor",
+     "text": "Barış, onları cumaya kadar belediyeye teslim etmen gerekiyor, biliyorsun değil mi?"
+    },
+    {
+     "i": 13,
+     "speaker": "Barış Sunguroğlu",
+     "text": "Biliyorum, merak etme."
+    },
+    {
+     "i": 14,
+     "speaker": "İlke Tamer",
+     "text": "Yarışmaya girecek miyiz peki? Kütüphane yarışması, teslim ocakta."
+    },
+    {
+     "i": 15,
+     "speaker": "Cem Özyalçın",
+     "text": "Keşke ama kim çizecek, ben haftanın dört günü buradayım."
+    },
+    {
+     "i": 16,
+     "speaker": "Defne Alkor",
+     "text": "Canım çok istiyor ama yok, bu yarışmayı pas geçiyoruz. Ekip zaten sınırda."
+    },
+    {
+     "i": 17,
+     "speaker": "İlke Tamer",
+     "text": "Tüh. Neyse, haklısın."
+    },
+    {
+     "i": 18,
+     "speaker": "Barış Sunguroğlu",
+     "text": "Bir de plotter yine çizgi atıyor. Servis çağırsak mı, yoksa yenisine mi baksak?"
+    },
+    {
+     "i": 19,
+     "speaker": "Defne Alkor",
+     "text": "Ona ay sonunda bütçeyi görünce karar veririz."
+    },
+    {
+     "i": 20,
+     "speaker": "İlke Tamer",
+     "text": "Çizim programının lisans maili de geldi, birimizin yenilemeyi halletmesi lazım."
+    },
+    {
+     "i": 21,
+     "speaker": "Defne Alkor",
+     "text": "Evet, doğru. Hadi bende bu kadar, Cem sen kaskını tak."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 7
+     },
+     {
+      "i": 16
+     }
+    ],
+    "tasks": [
+     {
+      "i": 8,
+      "assignee": "İlke Tamer",
+      "due": "2026-11-05"
+     },
+     {
+      "i": 9,
+      "assignee": "Cem Özyalçın",
+      "due": null
+     },
+     {
+      "i": 12,
+      "assignee": "Barış Sunguroğlu",
+      "due": "2026-11-06"
+     },
+     {
+      "i": 20,
+      "assignee": null,
+      "due": null
+     }
+    ]
+   }
+  },
+  {
+   "title": "E-ticaret ekibi, Kara Cuma hazırlığı",
+   "date": "2026-11-13",
+   "participants": [
+    "Selin Baykurt",
+    "Emre Topçuoğlu",
+    "Pınar Gezgin",
+    "Kaan Esmer",
+    "Melis Uçar"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Selin Baykurt",
+     "text": "Herkese günaydın, kahvesi olmayan varsa iki dakika bekleyebilirim."
+    },
+    {
+     "i": 1,
+     "speaker": "Kaan Esmer",
+     "text": "Benimki soğudu bile, gece üçe kadar loglara baktım."
+    },
+    {
+     "i": 2,
+     "speaker": "Selin Baykurt",
+     "text": "Ay evet, ödeme sayfası. Ne çıktı sonunda?"
+    },
+    {
+     "i": 3,
+     "speaker": "Kaan Esmer",
+     "text": "Bankanın tarafında zaman aşımı varmış. Bizde bir şey yok, gece ikide düzelttiler."
+    },
+    {
+     "i": 4,
+     "speaker": "Emre Topçuoğlu",
+     "text": "Kaç sipariş kaçtı peki?"
+    },
+    {
+     "i": 5,
+     "speaker": "Kaan Esmer",
+     "text": "Yüz kırk civarı sepet yarım kaldı. Listeyi çıkardım, ortak klasöre attım."
+    },
+    {
+     "i": 6,
+     "speaker": "Melis Uçar",
+     "text": "O insanlara bir şey versek ya, özür niyetine."
+    },
+    {
+     "i": 7,
+     "speaker": "Pınar Gezgin",
+     "text": "Yüzde on mu, ücretsiz kargo mu? Yüzde on marjı çok yer şu ara."
+    },
+    {
+     "i": 8,
+     "speaker": "Selin Baykurt",
+     "text": "Ücretsiz kargo olsun, indirime hiç girmeyelim."
+    },
+    {
+     "i": 9,
+     "speaker": "Melis Uçar",
+     "text": "Tamam, ben mesajı bugün öğlene kadar hazırlayıp yollarım hepsine."
+    },
+    {
+     "i": 10,
+     "speaker": "Selin Baykurt",
+     "text": "Şahane. Gelelim Kara Cuma'ya, iki hafta kaldı. Emre stok nasıl?"
+    },
+    {
+     "i": 11,
+     "speaker": "Emre Topçuoğlu",
+     "text": "Mont tarafı iyi, botlar gümrükte takılı. Yirmisinde çıkar diyorlar, inanırsan."
+    },
+    {
+     "i": 12,
+     "speaker": "Pınar Gezgin",
+     "text": "Bot gelmezse ana sayfadaki büyük görsel boşa düşer, bütün kampanya onun üstüne kurulu."
+    },
+    {
+     "i": 13,
+     "speaker": "Selin Baykurt",
+     "text": "Riske girmeyelim. Ana sayfanın yüzü mont olacak, bot gelirse ikinci sıraya koyarız."
+    },
+    {
+     "i": 14,
+     "speaker": "Pınar Gezgin",
+     "text": "Of, görseller baştan yani. Salıya kadar yeni seti çıkarırım."
+    },
+    {
+     "i": 15,
+     "speaker": "Emre Topçuoğlu",
+     "text": "Ben de gümrükçüyü bugün bir daha sıkıştırayım."
+    },
+    {
+     "i": 16,
+     "speaker": "Kaan Esmer",
+     "text": "Geçen seneki gibi çökmeyelim diye yük testi yapıyorum şu an, sonuçlar fena değil."
+    },
+    {
+     "i": 17,
+     "speaker": "Melis Uçar",
+     "text": "Canlı destek saatlerini uzatıyor muyuz? Geçen sene on ikide kapatmıştık."
+    },
+    {
+     "i": 18,
+     "speaker": "Selin Baykurt",
+     "text": "Bilmiyorum ki, senin ekip kaldırır mı?"
+    },
+    {
+     "i": 19,
+     "speaker": "Melis Uçar",
+     "text": "İki kişi daha bulursam kaldırır. Bulamazsam zor."
+    },
+    {
+     "i": 20,
+     "speaker": "Selin Baykurt",
+     "text": "Haftaya bir daha konuşalım o zaman bunu."
+    },
+    {
+     "i": 21,
+     "speaker": "Pınar Gezgin",
+     "text": "İade süresi ne olacak, onu da soruyorlar hep. Kampanya ürününde kısaltan çok."
+    },
+    {
+     "i": 22,
+     "speaker": "Selin Baykurt",
+     "text": "Yok, kampanya ürünlerinde de otuz gün, ayrım yapmıyoruz."
+    },
+    {
+     "i": 23,
+     "speaker": "Kaan Esmer",
+     "text": "Sitede hâlâ on dört yazıyor yalnız, onu bir düzelten olsun."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 8
+     },
+     {
+      "i": 13
+     },
+     {
+      "i": 22
+     }
+    ],
+    "tasks": [
+     {
+      "i": 9,
+      "assignee": "Melis Uçar",
+      "due": "2026-11-13"
+     },
+     {
+      "i": 14,
+      "assignee": "Pınar Gezgin",
+      "due": "2026-11-17"
+     },
+     {
+      "i": 15,
+      "assignee": "Emre Topçuoğlu",
+      "due": "2026-11-13"
+     },
+     {
+      "i": 23,
+      "assignee": null,
+      "due": null
+     }
+    ]
+   }
+  },
+  {
+   "title": "Diş kliniği sabah toplantısı",
+   "date": "2026-10-14",
+   "participants": [
+    "Aylin Demirsoy",
+    "Murat Kocagöz",
+    "Zehra Işıldak",
+    "Burcu Yalın"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Aylin Demirsoy",
+     "text": "Hastam dokuz buçukta, kısa tutalım olur mu? Zehra Hanım siz başlayın isterseniz."
+    },
+    {
+     "i": 1,
+     "speaker": "Zehra Işıldak",
+     "text": "Tabii hocam. Randevuya gelmeyen hasta sayısı çok arttı, geçen ay elli yedi kişi."
+    },
+    {
+     "i": 2,
+     "speaker": "Murat Kocagöz",
+     "text": "Elli yedi mi? Ben bu kadar olduğunu tahmin etmiyordum doğrusu."
+    },
+    {
+     "i": 3,
+     "speaker": "Zehra Işıldak",
+     "text": "Evet, özellikle öğleden sonraları. Bir gün önceden mesaj atıyoruz ama okumuyorlar."
+    },
+    {
+     "i": 4,
+     "speaker": "Burcu Yalın",
+     "text": "Kapora alan klinikler var. Biz de alabilir miyiz acaba?"
+    },
+    {
+     "i": 5,
+     "speaker": "Murat Kocagöz",
+     "text": "Bizim hasta profili kaporayı kaldırmaz gibi geliyor bana."
+    },
+    {
+     "i": 6,
+     "speaker": "Aylin Demirsoy",
+     "text": "Katılıyorum. Mesaj yetmiyorsa telefon edeceğiz, bundan sonra her hasta bir gün önceden aranacak."
+    },
+    {
+     "i": 7,
+     "speaker": "Zehra Işıldak",
+     "text": "Günde kırk arama demek bu hocam, resepsiyonda iki kişiyiz."
+    },
+    {
+     "i": 8,
+     "speaker": "Aylin Demirsoy",
+     "text": "Haklısınız. Bir ay görelim, altından kalkamazsanız destek almayı konuşuruz."
+    },
+    {
+     "i": 9,
+     "speaker": "Murat Kocagöz",
+     "text": "Röntgen cihazına geçebilir miyiz? Görüntülerde gölge var, dün iki hastada tekrar çektim."
+    },
+    {
+     "i": 10,
+     "speaker": "Burcu Yalın",
+     "text": "Kalibrasyonu en son martta yapılmıştı, kayıtlara baktım."
+    },
+    {
+     "i": 11,
+     "speaker": "Aylin Demirsoy",
+     "text": "Burcu Hanım, cumaya kadar teknik servisi getirtebilir misiniz?"
+    },
+    {
+     "i": 12,
+     "speaker": "Burcu Yalın",
+     "text": "Tabii hocam."
+    },
+    {
+     "i": 13,
+     "speaker": "Murat Kocagöz",
+     "text": "O arada odayı kullanmasak daha doğru olur sanki."
+    },
+    {
+     "i": 14,
+     "speaker": "Aylin Demirsoy",
+     "text": "Evet, servis gelene kadar iki numaralı oda kapalı."
+    },
+    {
+     "i": 15,
+     "speaker": "Zehra Işıldak",
+     "text": "Eyvah, yarınki hastalar ne olacak? Neyse, ben bugün hepsini arayıp yeni saat veririm."
+    },
+    {
+     "i": 16,
+     "speaker": "Murat Kocagöz",
+     "text": "Benim implant hastası da onların içinde, ağrısı vardı."
+    },
+    {
+     "i": 17,
+     "speaker": "Zehra Işıldak",
+     "text": "Bir numara öğleden sonra boş görünüyor hocam."
+    },
+    {
+     "i": 18,
+     "speaker": "Burcu Yalın",
+     "text": "Sterilizasyon kayıtlarını dijitale geçiriyoruz bu arada, şu an eylüle kadar geldik."
+    },
+    {
+     "i": 19,
+     "speaker": "Aylin Demirsoy",
+     "text": "Elinize sağlık. İl sağlık denetimi ne zaman demişlerdi?"
+    },
+    {
+     "i": 20,
+     "speaker": "Murat Kocagöz",
+     "text": "Kesin tarih vermediler daha. Dosyayı ben toparlarım, bu ayın yirmi altısına kadar elinizde olur."
+    },
+    {
+     "i": 21,
+     "speaker": "Aylin Demirsoy",
+     "text": "Harika. Bir de bekleme salonundaki klima su damlatıyor, ona da bir el atılsın."
+    },
+    {
+     "i": 22,
+     "speaker": "Burcu Yalın",
+     "text": "Dün altına kova koyduk, hastalar gülüyor artık."
+    },
+    {
+     "i": 23,
+     "speaker": "Aylin Demirsoy",
+     "text": "Gülsünler bari. Haydi ben kaçtım, hastam gelmiştir."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 6
+     },
+     {
+      "i": 14
+     }
+    ],
+    "tasks": [
+     {
+      "i": 11,
+      "assignee": "Burcu Yalın",
+      "due": "2026-10-16"
+     },
+     {
+      "i": 15,
+      "assignee": "Zehra Işıldak",
+      "due": "2026-10-14"
+     },
+     {
+      "i": 20,
+      "assignee": "Murat Kocagöz",
+      "due": "2026-10-26"
+     },
+     {
+      "i": 21,
+      "assignee": null,
+      "due": null
+     }
+    ]
+   }
+  },
+  {
+   "title": "Spor kulübü haftalık toplantı",
+   "date": "2026-08-24",
+   "participants": [
+    "Levent Akınsel",
+    "Rıza Dumanlı",
+    "Ceyda Öksüz",
+    "Tolga Bilgiç"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Levent Akınsel",
+     "text": "Maçı konuşmadan başlayamayacağız sanırım, geçmiş olsun hocam."
+    },
+    {
+     "i": 1,
+     "speaker": "Rıza Dumanlı",
+     "text": "Konuşmayalım abi, doksan artı dörtte yenen golü unutmaya çalışıyorum."
+    },
+    {
+     "i": 2,
+     "speaker": "Tolga Bilgiç",
+     "text": "Stoper kaydı ya, sahayı fazla sulamışlar."
+    },
+    {
+     "i": 3,
+     "speaker": "Rıza Dumanlı",
+     "text": "Evet, berbattı. Neyse. Furkan'ın dizi şişti, onu söyleyeyim, MR çekildi sabah."
+    },
+    {
+     "i": 4,
+     "speaker": "Levent Akınsel",
+     "text": "Sonuç ne zaman?"
+    },
+    {
+     "i": 5,
+     "speaker": "Rıza Dumanlı",
+     "text": "Yarın belli olur dediler. Menisküsse üç ay yok, değilse iki haftaya döner."
+    },
+    {
+     "i": 6,
+     "speaker": "Ceyda Öksüz",
+     "text": "Basına ne diyelim? İki gazeteci aradı bile."
+    },
+    {
+     "i": 7,
+     "speaker": "Levent Akınsel",
+     "text": "Sonuç çıkana kadar açıklama yapmıyoruz Ceyda, kim ararsa arasın."
+    },
+    {
+     "i": 8,
+     "speaker": "Ceyda Öksüz",
+     "text": "Tamamdır."
+    },
+    {
+     "i": 9,
+     "speaker": "Rıza Dumanlı",
+     "text": "Cumartesi deplasman var, uzak yol. Cuma geceden gitsek çocuklar dinlenir."
+    },
+    {
+     "i": 10,
+     "speaker": "Levent Akınsel",
+     "text": "Otel parası demek bu hocam. Kasada ne kaldı Tolga?"
+    },
+    {
+     "i": 11,
+     "speaker": "Tolga Bilgiç",
+     "text": "Forma parasını ödedik, altmış bin küsur kaldı. Yeter ama sonrası sıkışık."
+    },
+    {
+     "i": 12,
+     "speaker": "Rıza Dumanlı",
+     "text": "Ben sabah beşte kalkan takımla maç kazanamam, açık söyleyeyim."
+    },
+    {
+     "i": 13,
+     "speaker": "Levent Akınsel",
+     "text": "Peki hocam, sen kazandın, cuma akşamı yola çıkıyoruz. Tolga, otobüsle oteli ayarla, çarşamba akşamına kadar netleşsin."
+    },
+    {
+     "i": 14,
+     "speaker": "Tolga Bilgiç",
+     "text": "Olur. Yirmi iki kişi mi diyeyim?"
+    },
+    {
+     "i": 15,
+     "speaker": "Rıza Dumanlı",
+     "text": "Yirmi üç. Kadroyu ben perşembe antrenmandan sonra veririm sana."
+    },
+    {
+     "i": 16,
+     "speaker": "Ceyda Öksüz",
+     "text": "Altyapı seçmelerinin afişini bugün paylaştım, şimdiden bayağı mesaj geldi."
+    },
+    {
+     "i": 17,
+     "speaker": "Tolga Bilgiç",
+     "text": "Seçmeleri ücretli yapsak mı bu sene? Öbür kulüp alıyor."
+    },
+    {
+     "i": 18,
+     "speaker": "Rıza Dumanlı",
+     "text": "Olmaz ya, mahallenin çocuğundan para mı alacağız."
+    },
+    {
+     "i": 19,
+     "speaker": "Levent Akınsel",
+     "text": "Hoca haklı, seçmeler ücretsiz kalıyor, bu konuyu bir daha açmayalım."
+    },
+    {
+     "i": 20,
+     "speaker": "Ceyda Öksüz",
+     "text": "Soyunma odasının duşları akıyormuş hâlâ, veliler söyledi."
+    },
+    {
+     "i": 21,
+     "speaker": "Levent Akınsel",
+     "text": "Belediyeyi yarın ararım ben onun için, tesis sorumlusunu tanıyorum."
+    },
+    {
+     "i": 22,
+     "speaker": "Rıza Dumanlı",
+     "text": "Altyapıdaki çocukların sağlık raporları da eksik, biri velilerden istesin onları."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 7
+     },
+     {
+      "i": 13
+     },
+     {
+      "i": 19
+     }
+    ],
+    "tasks": [
+     {
+      "i": 13,
+      "assignee": "Tolga Bilgiç",
+      "due": "2026-08-26"
+     },
+     {
+      "i": 15,
+      "assignee": "Rıza Dumanlı",
+      "due": "2026-08-27"
+     },
+     {
+      "i": 21,
+      "assignee": "Levent Akınsel",
+      "due": "2026-08-25"
+     },
+     {
+      "i": 22,
+      "assignee": null,
+      "due": null
+     }
+    ]
+   }
+  },
+  {
+   "title": "Yayınevi yayın kurulu",
+   "date": "2026-12-10",
+   "participants": [
+    "Nilgün Saraçlı",
+    "Ferit Ulusan",
+    "Derya Kement",
+    "Haluk Pekcan"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Buyurun oturun, pencereyi kapatayım, inşaat sesi çekilmiyor."
+    },
+    {
+     "i": 1,
+     "speaker": "Haluk Pekcan",
+     "text": "Teşekkürler. Fuardan iyi döndük, onu söyleyerek başlayayım. Üç günde bin iki yüz kitap sattık."
+    },
+    {
+     "i": 2,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Geçen yıldan iyi. En çok ne gitti?"
+    },
+    {
+     "i": 3,
+     "speaker": "Haluk Pekcan",
+     "text": "Çocuk dizisi. İkinci kitap daha ikinci gün bitti, insanlar adını bırakıp gitti."
+    },
+    {
+     "i": 4,
+     "speaker": "Derya Kement",
+     "text": "Kapakları değiştirmemiz işe yaramış demek ki."
+    },
+    {
+     "i": 5,
+     "speaker": "Haluk Pekcan",
+     "text": "Yaradı vallahi. Bence hemen beş bin basalım."
+    },
+    {
+     "i": 6,
+     "speaker": "Ferit Ulusan",
+     "text": "Beş bin biraz cesur değil mi? Depoda birinci kitaptan hâlâ iki bin duruyor."
+    },
+    {
+     "i": 7,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Üç binde anlaşalım. İkinci kitabın yeni baskısı üç bin adet."
+    },
+    {
+     "i": 8,
+     "speaker": "Haluk Pekcan",
+     "text": "Benim için uygun. Matbaadan yarın teklif isterim."
+    },
+    {
+     "i": 9,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Roman çevirisi ne âlemde Ferit Bey?"
+    },
+    {
+     "i": 10,
+     "speaker": "Ferit Ulusan",
+     "text": "Çevirmen son iki bölümde. Ben gelen kısımları okuyorum, dili temiz ama dipnot çok fazla."
+    },
+    {
+     "i": 11,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Dipnotları kitabın sonuna alsak?"
+    },
+    {
+     "i": 12,
+     "speaker": "Ferit Ulusan",
+     "text": "Okur sürekli arkaya gidip gelmek zorunda kalır, bana kalırsa yarısı gereksiz zaten."
+    },
+    {
+     "i": 13,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Çevirmene sormadan bir şey demeyelim. Siz kendisiyle haftaya salı bir görüşün, bana da aktarın."
+    },
+    {
+     "i": 14,
+     "speaker": "Ferit Ulusan",
+     "text": "Memnuniyetle."
+    },
+    {
+     "i": 15,
+     "speaker": "Derya Kement",
+     "text": "Kapak için iki taslağım var, masada duran bunlar. Soldaki daha sakin, sağdaki biraz bağırıyor."
+    },
+    {
+     "i": 16,
+     "speaker": "Haluk Pekcan",
+     "text": "Rafta bağıran satar, ne yalan söyleyeyim."
+    },
+    {
+     "i": 17,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Ben de ilk bakışta sağdakine gittim. Ferit Bey?"
+    },
+    {
+     "i": 18,
+     "speaker": "Ferit Ulusan",
+     "text": "Soldaki kitabın ruhuna daha yakın ama çoğunluğa uyarım."
+    },
+    {
+     "i": 19,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Öyleyse kapak sağdaki."
+    },
+    {
+     "i": 20,
+     "speaker": "Derya Kement",
+     "text": "Yazı karakterini biraz inceltip baskıya hazır dosyayı yirmi bir aralıkta teslim ederim."
+    },
+    {
+     "i": 21,
+     "speaker": "Haluk Pekcan",
+     "text": "Sesli kitap teklifi vardı bir de, hani şu platform. Cevap bekliyorlar."
+    },
+    {
+     "i": 22,
+     "speaker": "Nilgün Saraçlı",
+     "text": "Sözleşmelerini okudum, telif oranı kabul edilebilir gibi değil. Teklifi geri çeviriyoruz."
+    },
+    {
+     "i": 23,
+     "speaker": "Haluk Pekcan",
+     "text": "Peki, uygun bir dille bildiririm kendilerine."
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 7
+     },
+     {
+      "i": 19
+     },
+     {
+      "i": 22
+     }
+    ],
+    "tasks": [
+     {
+      "i": 8,
+      "assignee": "Haluk Pekcan",
+      "due": "2026-12-11"
+     },
+     {
+      "i": 13,
+      "assignee": "Ferit Ulusan",
+      "due": "2026-12-15"
+     },
+     {
+      "i": 20,
+      "assignee": "Derya Kement",
+      "due": "2026-12-21"
+     },
+     {
+      "i": 23,
+      "assignee": "Haluk Pekcan",
+      "due": null
+     }
+    ]
+   }
+  },
+  {
+   "title": "Saha bakım ekibi vardiya toplantısı",
+   "date": "2027-01-19",
+   "participants": [
+    "Yusuf Elmacıoğlu",
+    "Serkan Tunalı",
+    "Gökhan Boztepe",
+    "İpek Sarıkaş"
+   ],
+   "segments": [
+    {
+     "i": 0,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Kar durdu mu dışarıda? Üç numaraya çıkabilecek miyiz bugün?"
+    },
+    {
+     "i": 1,
+     "speaker": "Serkan Tunalı",
+     "text": "Yol kapalı şefim, greyder öğlen geçecekmiş."
+    },
+    {
+     "i": 2,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "İyi, acele yok. Gece arızayı bir anlatın önce, vardiya defterine yarım yazılmış."
+    },
+    {
+     "i": 3,
+     "speaker": "Gökhan Boztepe",
+     "text": "On bire çeyrek kala trafonun bir fazı düştü. Gittik baktık, sigorta atmış, değiştirdik, on iki gibi enerji geri geldi."
+    },
+    {
+     "i": 4,
+     "speaker": "İpek Sarıkaş",
+     "text": "Ama yük grafiğinde ondan önce de oynama var. Sigorta sonuç bence, sebep değil."
+    },
+    {
+     "i": 5,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Neyden şüpheleniyorsun?"
+    },
+    {
+     "i": 6,
+     "speaker": "İpek Sarıkaş",
+     "text": "Kablo başlığında nem olabilir. Geçen kış da aynı fiderde oldu."
+    },
+    {
+     "i": 7,
+     "speaker": "Gökhan Boztepe",
+     "text": "Olabilir valla, başlık eski zaten."
+    },
+    {
+     "i": 8,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "İpek, sen o fiderin son altı aylık kayıtlarını çıkar, yarına masamda olsun."
+    },
+    {
+     "i": 9,
+     "speaker": "İpek Sarıkaş",
+     "text": "Tamam."
+    },
+    {
+     "i": 10,
+     "speaker": "Serkan Tunalı",
+     "text": "Termal kamerayla da bir tarasak iyi olur aslında, nem varsa ısınma yapar."
+    },
+    {
+     "i": 11,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Kamera bizde mi?"
+    },
+    {
+     "i": 12,
+     "speaker": "Gökhan Boztepe",
+     "text": "Değil, öbür şantiyeye vermiştik aralıkta, geri gelmedi."
+    },
+    {
+     "i": 13,
+     "speaker": "Serkan Tunalı",
+     "text": "Ben alırım onu, perşembe zaten oraya gidiyorum."
+    },
+    {
+     "i": 14,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Güzel. Planlı bakım cumaydı ama bu havada direğe adam çıkarmam ben. Bakımı haftaya çarşambaya alıyoruz."
+    },
+    {
+     "i": 15,
+     "speaker": "Gökhan Boztepe",
+     "text": "Köylere kesinti duyurusu gitmişti ama, cuma diye biliyorlar."
+    },
+    {
+     "i": 16,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Doğru ya. Yeni tarihle tekrar duyuru çıkması lazım, bugün gitsin o."
+    },
+    {
+     "i": 17,
+     "speaker": "İpek Sarıkaş",
+     "text": "Depoyu sayıyorum bir haftadır, üçte ikisi bitti. İzolatörden neredeyse hiç kalmamış."
+    },
+    {
+     "i": 18,
+     "speaker": "Serkan Tunalı",
+     "text": "İkinci elini satan var onların, yarı fiyatına."
+    },
+    {
+     "i": 19,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Yok, ikinci el malzeme sokmuyoruz bu sahaya, o iş kapandı."
+    },
+    {
+     "i": 20,
+     "speaker": "İpek Sarıkaş",
+     "text": "O zaman sıfırının siparişini ben açarım, sayım bir bitsin."
+    },
+    {
+     "i": 21,
+     "speaker": "Gökhan Boztepe",
+     "text": "Kışlık eldivenler de yırtık pırtık, parmaklarımız dondu gece."
+    },
+    {
+     "i": 22,
+     "speaker": "Yusuf Elmacıoğlu",
+     "text": "Haklısınız. Gökhan, herkesin bedenini topla, ay sonuna kadar bana ilet."
+    },
+    {
+     "i": 23,
+     "speaker": "Serkan Tunalı",
+     "text": "Şefim greyder geçmiş, telsizden söylediler, çıkalım mı?"
+    }
+   ],
+   "gold": {
+    "decisions": [
+     {
+      "i": 14
+     },
+     {
+      "i": 19
+     }
+    ],
+    "tasks": [
+     {
+      "i": 8,
+      "assignee": "İpek Sarıkaş",
+      "due": "2027-01-20"
+     },
+     {
+      "i": 13,
+      "assignee": "Serkan Tunalı",
+      "due": "2027-01-21"
+     },
+     {
+      "i": 16,
+      "assignee": null,
+      "due": "2027-01-19"
+     },
+     {
+      "i": 20,
+      "assignee": "İpek Sarıkaş",
+      "due": null
+     },
+     {
+      "i": 22,
+      "assignee": "Gökhan Boztepe",
+      "due": "2027-01-31"
+     }
+    ]
+   }
+  }
+ ]
+}

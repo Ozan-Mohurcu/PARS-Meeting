@@ -1,0 +1,3 @@
+# torch, numpy ve huggingface_hub kurulu bir Python'a eklenen iki paket. normalizer-tr özetleri: Windows x64, Python 3.11–3.14.
+ema-lightning==1.3.0 --hash=sha256:a5d8540e93f03e92a93b2f302028d184bba7aa322a7e285cf1139b708e715d83
+normalizer-tr==0.11.1 --hash=sha256:963a6a0a101deb0b877e32b10c54d3fcdf56c7a49e815d665f2c815b8f5a1193 --hash=sha256:7c9913e341a7002057d5f8b7af410790636b22534221fa32918c93efaceda90f --hash=sha256:9f1e512d1dd570a56025d80014d53aa76cfc5ded9c1de3a526ab9a2848229923 --hash=sha256:1cebdbbab0a09d1d71c825b9964b8d7d4ba49970c79e435d5fcf6a94a8798904

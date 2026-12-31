@@ -1,0 +1,14 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Sahte Meet (test)</title><body>
+<div id="lobby"><button aria-label="Mikrofonu kapat" id="mic">mic</button><button aria-label="Kamerayı kapat" id="cam">cam</button><input type="text" placeholder="Adınız"><button id="ask">Katılma isteği gönder</button></div>
+<div id="wait" hidden>İçeri alınmayı bekliyorsunuz</div><div id="room" hidden><button aria-label="Altyazıları aç" id="cc">cc</button><button aria-label="Görüşmeden ayrıl" id="leave">x</button></div>
+<script>
+const $ = (i) => document.getElementById(i), mode = new URLSearchParams(location.search).get('mode'), log = (k, v) => fetch('/log', { method: 'POST', body: JSON.stringify([k, v]) });
+mic.onclick = () => (mic.remove(), log('mic', 'off')); cam.onclick = () => (cam.remove(), log('cam', 'off'));
+navigator.mediaDevices.getUserMedia({ audio: true, video: true }).then(() => log('media', 'granted'), (e) => log('media', e.name));
+ask.onclick = () => { log('name', document.querySelector('input').value); $('lobby').remove(); if (mode === 'deny') { document.body.append('Katılma isteğiniz reddedildi'); return; } $('wait').hidden = false; setTimeout(() => { $('wait').remove(); $('room').hidden = false; log('admitted', 1); }, 900); };
+$('leave').onclick = () => log('left', 1);
+$('cc').onclick = () => { const r = document.createElement('div'); r.setAttribute('role', 'region'); r.setAttribute('aria-label', 'Altyazılar'); document.body.append(r);
+  const row = (n) => { const d = document.createElement('div'); d.innerHTML = `<div>${n}</div><div></div>`; r.append(d); return d.lastChild; };
+  const a = row('Ayşe Demir'), A = 'Rapor taslağını cuma gününe kadar hazırlayacağım.'.split(' '); let i = 0;
+  const h = setInterval(() => { a.textContent = A.slice(0, ++i).join(' '); if (i === A.length) { clearInterval(h); row(mode === 'alien' ? 'Davetsiz Kişi' : 'Mehmet Kaya').textContent = 'Bu öneriyi kabul etmeye karar verdik.'; setTimeout(() => { if (mode === 'ok') document.body.append('Görüşme sona erdi'); }, 1500); } }, 150); };
+</script></body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PARS Meeting</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/source-serif-4-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="PARS Meeting açılışı"><div class="mark" aria-hidden="true"><span>P</span><span>A</span><span>R</span><span>S</span></div><img alt="" hidden><video muted playsinline preload="metadata" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"></video><p><b>PARS</b> Meeting</p><button type="button">Atla</button></div>
+<a class="skip" href="#main">İçeriğe geç</a>
+<div id="app">
+  <nav aria-label="Ana gezinme">
+    <a class="brand" href="#/" aria-label="PARS Meeting, ana sayfa">P</a>
+    <ul>
+      <li><a href="#/" data-icon="video">Toplantılar</a></li>
+      <li><a href="#/takvim" data-icon="calendar">Takvim</a></li>
+      <li><a href="#/arsiv" data-icon="doc">Arşiv</a></li>
+      <li><a href="#/isler" data-icon="check">Kararlar ve&nbsp;İşler</a></li>
+      <li><a href="#/akis" data-icon="graph">Akış Haritası</a></li>
+      <li><a href="#/ema" data-icon="wave">EMA Studio</a></li>
+      <li><a href="#/gizlilik" data-icon="lock">Gizlilik</a></li>
+    </ul>
+  </nav>
+  <header id="top"><p><b>PARS</b> Meeting</p><span>Veriler bu bilgisayarda</span><button id="new" class="primary" type="button">Yeni toplantı</button></header>
+  <aside id="list" aria-label="Takvim ve toplantılar"></aside>
+  <main id="main" tabindex="-1"></main>
+  <aside id="side" aria-label="EMA ve ayrıntı"></aside>
+</div>
+<div id="livebar" role="status" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
